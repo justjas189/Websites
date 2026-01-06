@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Local Guide | Best Products & Services in Japan</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="weather-info">
+                    <i class="fas fa-cloud-sun"></i>
+                    <span>Tokyo: 12°C</span>
+                </div>
+                <div class="header-links">
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#" class="lang-switch"><i class="fas fa-globe"></i> EN / 日本語</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">
+                    <span class="logo-icon">🗾</span>
+                    <span class="logo-text">Japan<span class="highlight">Guide</span></span>
+                </a>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search categories, services, places...">
+                    <button type="button" id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#entertainment" class="nav-link active">Entertainment</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#activities" class="nav-link">Activities</a></li>
+                    <li><a href="#shopping" class="nav-link">Shopping</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">More <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#food">Food & Dining</a></li>
+                            <li><a href="#travel">Travel & Tourism</a></li>
+                            <li><a href="#culture">Culture & Arts</a></li>
+                            <li><a href="#technology">Technology</a></li>
+                            <li><a href="#health">Health & Wellness</a></li>
+                            <li><a href="#education">Education</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover the Best of <span class="highlight">Japan</span></h1>
+                <p>Your ultimate guide to the finest products, services, and experiences across the Land of the Rising Sun</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="What are you looking for?">
+                    <select id="categorySelect">
+                        <option value="">All Categories</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="services">Services</option>
+                        <option value="activities">Activities</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="food">Food & Dining</option>
+                        <option value="travel">Travel</option>
+                    </select>
+                    <button type="button"><i class="fas fa-search"></i> Search</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Reviews</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">47</span>
+                        <span class="stat-label">Prefectures</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Categories</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Categories Section -->
+    <section class="categories-main" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Categories</h2>
+                <p>Explore the most sought-after categories in Japan</p>
+            </div>
+            <div class="category-grid">
+                <!-- Entertainment -->
+                <div class="category-card featured" id="entertainment">
+                    <div class="category-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Entertainment</h3>
+                        <p>Anime, Gaming, Karaoke, Concerts & More</p>
+                        <ul class="subcategories">
+                            <li><a href="#">Anime & Manga</a></li>
+                            <li><a href="#">Video Games</a></li>
+                            <li><a href="#">Karaoke Bars</a></li>
+                            <li><a href="#">Live Concerts</a></li>
+                            <li><a href="#">Theme Parks</a></li>
+                            <li><a href="#">Pachinko</a></li>
+                        </ul>
+                        <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <span class="category-badge">Most Popular</span>
+                </div>
+
+                <!-- Services -->
+                <div class="category-card featured" id="services">
+                    <div class="category-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Services</h3>
+                        <p>Professional services for daily life</p>
+                        <ul class="subcategories">
+                            <li><a href="#">Banking & Finance</a></li>
+                            <li><a href="#">Real Estate</a></li>
+                            <li><a href="#">Legal Services</a></li>
+                            <li><a href="#">Translation</a></li>
+                            <li><a href="#">Moving Services</a></li>
+                            <li><a href="#">Home Repair</a></li>
+                        </ul>
+                        <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <span class="category-badge trending">Trending</span>
+                </div>
+
+                <!-- Activities -->
+                <div class="category-card featured" id="activities">
+                    <div class="category-icon">
+                        <i class="fas fa-hiking"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Activities</h3>
+                        <p>Adventures and experiences await</p>
+                        <ul class="subcategories">
+                            <li><a href="#">Onsen & Spas</a></li>
+                            <li><a href="#">Martial Arts</a></li>
+                            <li><a href="#">Tea Ceremony</a></li>
+                            <li><a href="#">Hiking & Nature</a></li>
+                            <li><a href="#">Skiing & Snowboarding</a></li>
+                            <li><a href="#">Fitness & Gyms</a></li>
+                        </ul>
+                        <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Shopping -->
+                <div class="category-card featured" id="shopping">
+                    <div class="category-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Shopping</h3>
+                        <p>From electronics to traditional crafts</p>
+                        <ul class="subcategories">
+                            <li><a href="#">Electronics</a></li>
+                            <li><a href="#">Fashion & Apparel</a></li>
+                            <li><a href="#">100 Yen Shops</a></li>
+                            <li><a href="#">Department Stores</a></li>
+                            <li><a href="#">Traditional Crafts</a></li>
+                            <li><a href="#">Duty Free</a></li>
+                        </ul>
+                        <a href="#" class="category-btn">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-star"></i> Featured Reviews</h2>
+                <p>Handpicked recommendations from our experts</p>
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="entertainment">Entertainment</button>
+                    <button class="filter-btn" data-filter="food">Food</button>
+                    <button class="filter-btn" data-filter="activities">Activities</button>
+                    <button class="filter-btn" data-filter="services">Services</button>
+                </div>
+            </div>
+            <div class="featured-grid">
+                <!-- Featured Card 1 -->
+                <article class="featured-card" data-category="entertainment">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600" alt="Tokyo Nightlife">
+                        <span class="card-badge">Jan 2026</span>
+                        <span class="card-category">Entertainment</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">10 Best Karaoke Bars in Tokyo for an Unforgettable Night</a></h3>
+                        <p>Experience the best karaoke spots in Tokyo, from luxurious private rooms to budget-friendly options with amazing song selections.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Tokyo</span>
+                            <span><i class="fas fa-eye"></i> 15.2K views</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Card 2 -->
+                <article class="featured-card" data-category="food">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600" alt="Sushi Restaurant">
+                        <span class="card-badge">Jan 2026</span>
+                        <span class="card-category">Food & Dining</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">Top 15 Sushi Restaurants in Osaka You Must Visit</a></h3>
+                        <p>From Michelin-starred establishments to hidden gems, discover the finest sushi experiences Osaka has to offer.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Osaka</span>
+                            <span><i class="fas fa-eye"></i> 12.8K views</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Card 3 -->
+                <article class="featured-card" data-category="activities">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600" alt="Japanese Temple">
+                        <span class="card-badge">Dec 2025</span>
+                        <span class="card-category">Activities</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">8 Best Onsen Resorts in Hakone for Ultimate Relaxation</a></h3>
+                        <p>Escape the city and unwind in these top-rated hot spring resorts with stunning views of Mount Fuji.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Hakone</span>
+                            <span><i class="fas fa-eye"></i> 10.5K views</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Card 4 -->
+                <article class="featured-card" data-category="services">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?w=600" alt="Tokyo Cityscape">
+                        <span class="card-badge">Dec 2025</span>
+                        <span class="card-category">Services</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">7 Best English-Friendly Banks in Japan for Foreigners</a></h3>
+                        <p>Navigate Japanese banking with ease. Our comprehensive guide to foreigner-friendly banks and services.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Nationwide</span>
+                            <span><i class="fas fa-eye"></i> 18.3K views</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Card 5 -->
+                <article class="featured-card" data-category="entertainment">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565618754154-c8011e5df2a6?w=600" alt="Akihabara">
+                        <span class="card-badge">Jan 2026</span>
+                        <span class="card-category">Entertainment</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">12 Must-Visit Anime Shops in Akihabara</a></h3>
+                        <p>The ultimate otaku paradise awaits! Explore the best anime, manga, and gaming stores in Electric Town.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Tokyo</span>
+                            <span><i class="fas fa-eye"></i> 22.1K views</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured Card 6 -->
+                <article class="featured-card" data-category="food">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600" alt="Ramen">
+                        <span class="card-badge">Dec 2025</span>
+                        <span class="card-category">Food & Dining</span>
+                    </div>
+                    <div class="card-content">
+                        <h3><a href="#">The 10 Best Ramen Shops in Fukuoka</a></h3>
+                        <p>Home of Hakata ramen! Discover the legendary tonkotsu ramen joints that locals swear by.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Fukuoka</span>
+                            <span><i class="fas fa-eye"></i> 9.7K views</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="load-more">
+                <button class="btn-load-more">Load More Articles <i class="fas fa-chevron-down"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Categories Grid -->
+    <section class="additional-categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore More Categories</h2>
+                <p>Discover everything Japan has to offer</p>
+            </div>
+            <div class="mini-category-grid">
+                <a href="#" class="mini-category" id="food">
+                    <i class="fas fa-utensils"></i>
+                    <span>Food & Dining</span>
+                    <small>150+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category" id="travel">
+                    <i class="fas fa-plane"></i>
+                    <span>Travel & Tourism</span>
+                    <small>120+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category" id="culture">
+                    <i class="fas fa-torii-gate"></i>
+                    <span>Culture & Arts</span>
+                    <small>85+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category" id="technology">
+                    <i class="fas fa-microchip"></i>
+                    <span>Technology</span>
+                    <small>95+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category" id="health">
+                    <i class="fas fa-heart-pulse"></i>
+                    <span>Health & Wellness</span>
+                    <small>70+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category" id="education">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Education</span>
+                    <small>60+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-car"></i>
+                    <span>Transportation</span>
+                    <small>45+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-home"></i>
+                    <span>Real Estate</span>
+                    <small>55+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Business</span>
+                    <small>40+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-baby"></i>
+                    <span>Family & Kids</span>
+                    <small>35+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-paw"></i>
+                    <span>Pets</span>
+                    <small>30+ Reviews</small>
+                </a>
+                <a href="#" class="mini-category">
+                    <i class="fas fa-camera"></i>
+                    <span>Photography</span>
+                    <small>25+ Reviews</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section">
+        <div class="container">
+            <div class="trending-wrapper">
+                <div class="trending-sidebar">
+                    <h3><i class="fas fa-fire"></i> Trending Now</h3>
+                    <ul class="trending-list">
+                        <li>
+                            <span class="trend-number">1</span>
+                            <div class="trend-content">
+                                <a href="#">Best Ski Resorts in Hokkaido</a>
+                                <span class="trend-category">Activities</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="trend-number">2</span>
+                            <div class="trend-content">
+                                <a href="#">New Year Shrine Visits Guide</a>
+                                <span class="trend-category">Culture</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="trend-number">3</span>
+                            <div class="trend-content">
+                                <a href="#">Top Izakaya in Shibuya</a>
+                                <span class="trend-category">Food</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="trend-number">4</span>
+                            <div class="trend-content">
+                                <a href="#">Best Mobile Plans for Tourists</a>
+                                <span class="trend-category">Services</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="trend-number">5</span>
+                            <div class="trend-content">
+                                <a href="#">Winter Illuminations 2026</a>
+                                <span class="trend-category">Entertainment</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="trending-main">
+                    <div class="region-selector">
+                        <h3><i class="fas fa-map-japan"></i> Browse by Region</h3>
+                        <div class="region-grid">
+                            <a href="#" class="region-card">
+                                <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?w=400" alt="Tokyo">
+                                <div class="region-info">
+                                    <h4>Tokyo</h4>
+                                    <span>250+ Reviews</span>
+                                </div>
+                            </a>
+                            <a href="#" class="region-card">
+                                <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?w=400" alt="Kyoto">
+                                <div class="region-info">
+                                    <h4>Kyoto</h4>
+                                    <span>180+ Reviews</span>
+                                </div>
+                            </a>
+                            <a href="#" class="region-card">
+                                <img src="https://images.unsplash.com/photo-1589452271712-64b8a66c7b71?w=400" alt="Osaka">
+                                <div class="region-info">
+                                    <h4>Osaka</h4>
+                                    <span>150+ Reviews</span>
+                                </div>
+                            </a>
+                            <a href="#" class="region-card">
+                                <img src="https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?w=400" alt="Hokkaido">
+                                <div class="region-info">
+                                    <h4>Hokkaido</h4>
+                                    <span>90+ Reviews</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Viewed Section -->
+    <section class="top-viewed-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-crown"></i> Top Viewed This Month</h2>
+                <p>The most popular articles our readers love</p>
+            </div>
+            <div class="top-viewed-grid">
+                <article class="top-viewed-card large">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800" alt="Mount Fuji">
+                    <div class="top-viewed-content">
+                        <span class="top-badge"><i class="fas fa-trophy"></i> #1 Most Viewed</span>
+                        <h3><a href="#">Complete Guide to Climbing Mount Fuji in 2026</a></h3>
+                        <p>Everything you need to know about climbing Japan's iconic mountain, from preparation to summit.</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-eye"></i> 45.2K views</span>
+                            <span><i class="fas fa-calendar"></i> Dec 2025</span>
+                        </div>
+                    </div>
+                </article>
+                <div class="top-viewed-list">
+                    <article class="top-viewed-item">
+                        <span class="rank">2</span>
+                        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=200" alt="JR Pass">
+                        <div class="item-content">
+                            <h4><a href="#">Is the JR Pass Worth It? 2026 Price Analysis</a></h4>
+                            <span><i class="fas fa-eye"></i> 38.1K views</span>
+                        </div>
+                    </article>
+                    <article class="top-viewed-item">
+                        <span class="rank">3</span>
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=200" alt="Cherry Blossom">
+                        <div class="item-content">
+                            <h4><a href="#">Cherry Blossom Forecast 2026: Best Viewing Spots</a></h4>
+                            <span><i class="fas fa-eye"></i> 32.5K views</span>
+                        </div>
+                    </article>
+                    <article class="top-viewed-item">
+                        <span class="rank">4</span>
+                        <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=200" alt="Shibuya">
+                        <div class="item-content">
+                            <h4><a href="#">Best Budget Hotels in Tokyo Under ¥5,000</a></h4>
+                            <span><i class="fas fa-eye"></i> 28.9K views</span>
+                        </div>
+                    </article>
+                    <article class="top-viewed-item">
+                        <span class="rank">5</span>
+                        <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?w=200" alt="Japanese Food">
+                        <div class="item-content">
+                            <h4><a href="#">50 Japanese Foods You Must Try</a></h4>
+                            <span><i class="fas fa-eye"></i> 25.7K views</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Updated with Japan's Best</h2>
+                    <p>Subscribe to our newsletter and never miss our latest reviews, guides, and recommendations.</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🗾</span>
+                        <span class="logo-text">Japan<span class="highlight">Guide</span></span>
+                    </a>
+                    <p>Your trusted source for the best products, services, and experiences in Japan. We provide honest, detailed reviews to help you make informed decisions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-line"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Entertainment</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Activities</a></li>
+                        <li><a href="#">Shopping</a></li>
+                        <li><a href="#">Food & Dining</a></li>
+                        <li><a href="#">Travel</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Popular Regions</h4>
+                    <ul>
+                        <li><a href="#">Tokyo</a></li>
+                        <li><a href="#">Kyoto</a></li>
+                        <li><a href="#">Osaka</a></li>
+                        <li><a href="#">Hokkaido</a></li>
+                        <li><a href="#">Okinawa</a></li>
+                        <li><a href="#">Nagoya</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">How We Review</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JapanGuide. All Rights Reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> in Tokyo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
